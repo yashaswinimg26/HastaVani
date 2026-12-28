@@ -1,0 +1,11 @@
+.env
+*.env
+!.env.example
+backend/data/
+__pycache__/
+node_modules/
+frontend/dist/
+frontend/public/mediapipe/
+e2e_out/
+*.log
+.DS_Store

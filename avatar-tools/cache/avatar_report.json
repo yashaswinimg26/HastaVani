@@ -1,0 +1,51 @@
+{
+ "parts": {
+  "head": {
+   "verts": 7001,
+   "tris": 13998
+  },
+  "chest": {
+   "verts": 1751,
+   "tris": 3498
+  },
+  "arm_L": {
+   "verts": 8518,
+   "tris": 17000
+  },
+  "arm_R": {
+   "verts": 8518,
+   "tris": 17000
+  },
+  "shirt": {
+   "verts": 8502,
+   "tris": 17000
+  },
+  "jeans": {
+   "verts": 7502,
+   "tris": 15000
+  },
+  "shoe_L": {
+   "verts": 2760,
+   "tris": 5500
+  },
+  "shoe_R": {
+   "verts": 2760,
+   "tris": 5500
+  },
+  "sole_L": {
+   "verts": 1502,
+   "tris": 3000
+  },
+  "sole_R": {
+   "verts": 1502,
+   "tris": 3000
+  },
+  "hair": {
+   "verts": 5502,
+   "tris": 11000
+  }
+ },
+ "bones": 72,
+ "tris": 111496,
+ "bytes": 4809932
+}

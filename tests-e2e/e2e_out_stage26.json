@@ -1,0 +1,7 @@
+{
+ "overlay controls exist, on by default": "PASS",
+ "face-mesh model files were loaded from /mediapipe/face_mesh (local, no CDN)": "PASS",
+ "turning the overlay off removes the face mesh drawing": "PASS",
+ "numbers toggle is disabled while overlay is off": "PASS",
+ "no page errors": "PASS"
+}

@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><body><img id="im"><canvas id="c" width="640" height="480"></canvas>
+<script src="/mediapipe/hands/hands.js"></script>
+<script>
+window.ready=false;
+const hands=new Hands({locateFile:f=>"/mediapipe/hands/"+f});
+hands.setOptions({maxNumHands:2,modelComplexity:1,minDetectionConfidence:0.4,minTrackingConfidence:0.4});
+let resolve; hands.onResults(r=>resolve((r.multiHandLandmarks||[]).map((lm,i)=>({landmarks:lm.map(p=>({x:p.x,y:p.y,z:p.z})),label:r.multiHandedness[i].label}))));
+window.run=async(url)=>{const im=document.getElementById("im");await new Promise((ok,no)=>{im.onload=ok;im.onerror=no;im.src=url;});
+  const c=document.getElementById("c"),g=c.getContext("2d");c.width=im.naturalWidth;c.height=im.naturalHeight;g.drawImage(im,0,0);
+  const p=new Promise(r=>resolve=r);await hands.send({image:c});return await p;};
+hands.initialize().then(()=>window.ready=true);
+</script>

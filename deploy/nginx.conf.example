@@ -1,0 +1,29 @@
+# Example nginx site for HastaVani. Replace YOUR-DOMAIN. Get a free HTTPS certificate with certbot (Let's Encrypt).
+# Frontend = the built folder frontend/dist. Backend = uvicorn on 127.0.0.1:8000 started with HASTAVANI_ENV=production.
+server { listen 80; server_name YOUR-DOMAIN; return 301 https://$host$request_uri; }
+server {
+  listen 443 ssl http2; server_name YOUR-DOMAIN;
+  ssl_certificate     /etc/letsencrypt/live/YOUR-DOMAIN/fullchain.pem;
+  ssl_certificate_key /etc/letsencrypt/live/YOUR-DOMAIN/privkey.pem;
+  root /var/www/hastavani/dist; index index.html;
+  client_max_body_size 26m;
+
+  add_header Strict-Transport-Security "max-age=31536000" always;
+  add_header X-Content-Type-Options "nosniff" always;
+  add_header X-Frame-Options "DENY" always;
+  add_header Referrer-Policy "no-referrer" always;
+  add_header Permissions-Policy "camera=(self), microphone=(self), geolocation=(), payment=(), usb=()" always;
+  # Same policy as the <meta> tag in index.html, but as a header it can also carry frame-ancestors.
+  # connect-src is 'self' only: with this setup the browser calls /api on the same domain (nginx proxies it).
+  add_header Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data:; font-src 'self'; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'" always;
+
+  location /api/ {
+    proxy_pass http://127.0.0.1:8000;
+    proxy_set_header X-Forwarded-For $remote_addr;   # then set TRUSTED_PROXY=1 for the backend
+    proxy_set_header Host $host;
+    proxy_read_timeout 60s;
+  }
+  location / { try_files $uri /index.html; }          # single-page app: unknown paths reach React (which shows the 404 page)
+  location = /sw.js { add_header Cache-Control "no-cache"; }
+  location ~ /\.(?!well-known) { deny all; }          # never serve .env, .git and similar
+}

@@ -1,0 +1,12 @@
+{
+ "_note": "Sentence-level facial markers. Values are NOT verified by an ISL signer; edit freely. browUp/browDown/shake are 0..1.",
+ "wh_question": {
+  "browDown": 0.55
+ },
+ "yes_no_question": {
+  "browUp": 0.8
+ },
+ "negation_headshake": {
+  "shake": 1.0
+ }
+}

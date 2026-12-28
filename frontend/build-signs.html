@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Build signs from videos</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; max-width: 860px; margin: 24px auto; padding: 0 16px; color: #1a1a1d; }
+  fieldset { border: 1px solid #ccc; border-radius: 10px; margin: 14px 0; padding: 12px 16px; }
+  label { display: block; margin: 6px 0; } input[type=number], select { padding: 4px 6px; }
+  button { padding: 8px 14px; border-radius: 8px; border: 1px solid #888; background: #fff; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  #log { white-space: pre-wrap; font: 13px/1.4 ui-monospace, monospace; background: #f4f6fb; padding: 10px; border-radius: 8px; max-height: 260px; overflow: auto; }
+  table { border-collapse: collapse; } td, th { border: 1px solid #ddd; padding: 3px 8px; font-size: 13px; }
+  .muted { color: #666; font-size: 13px; }
+</style>
+</head>
+<body>
+<h1>Build signs from videos</h1>
+<p class="muted">Turns a folder of sign videos (for example the Hugging Face dataset <code>vidit031/isl-isolated-40words</code>, downloaded to your computer) into a
+signs file for the main app's <b>Import signs</b> button. Everything runs in this browser tab with the same hand tracker as the app; no video is uploaded.
+Check the dataset's licence before using it for anything beyond research.</p>
+
+<fieldset><legend>1. Videos</legend>
+  <label>Video files (select many): <input id="videos" type="file" accept="video/*" multiple /></label>
+  <label>…or a whole folder: <input id="folder" type="file" webkitdirectory /></label>
+  <label>Optional metadata CSV (the dataset's <code>.csv</code>): <input id="csv" type="file" accept=".csv,text/csv" /></label>
+  <div id="csvcols" class="muted"></div>
+  <label>File-path column: <select id="pathCol"></select> &nbsp; Word column: <select id="wordCol"></select></label>
+  <p class="muted">Without a CSV the word is taken from the folder name, or from the file name before the first <code>_</code>, <code>-</code> or digit.</p>
+</fieldset>
+
+<fieldset><legend>1b. Add to words you already have (optional)</legend>
+  <label>Existing signs file (<code>my-signs.json</code> exported from the app): <input id="existing" type="file" accept="application/json" /></label>
+  <p class="muted">If chosen, the new words are merged into it, so you can keep adding words batch by batch.</p>
+</fieldset>
+
+<fieldset><legend>2. Options</legend>
+  <label>Frames per second to analyse: <input id="fps" type="number" value="12" min="4" max="30" /></label>
+  <label>Max clips per word: <input id="maxPer" type="number" value="12" min="1" max="100" /></label>
+  <label>Max seconds per clip: <input id="maxSec" type="number" value="6" min="1" max="30" /></label>
+</fieldset>
+
+<p><button id="go" disabled>Build</button> <button id="dl" disabled>Download signs file (my-signs.json)</button> <button id="stop" disabled>Stop</button></p>
+<progress id="prog" value="0" max="1" style="width:100%"></progress>
+<div id="log"></div>
+<h3>Check on the clips themselves (leave-one-out)</h3>
+<p class="muted">Each clip is matched against all the OTHER clips. This shows whether the method separates your words; it does not predict accuracy for a new person on your webcam.</p>
+<div id="result"></div>
+<video id="v" muted playsinline style="display:none"></video>
+<script type="module" src="/src/tools/buildSigns.js"></script>
+</body>
+</html>

@@ -1,0 +1,5845 @@
+{
+ "_readme": [
+  "Custom ISL mapping: English words -> ISL GLOSS labels.",
+  "A gloss is only a LABEL for an entry in your sign database. It does not describe how the sign looks.",
+  "status: 'unverified' = mapping not yet checked against ISLRTC reference / a signer;",
+  "        'verified'   = checked, sign articulation recorded in assets/refs;",
+  "        'animated'   = the avatar animation (action) exists and works -> only these play without fallback.",
+  "Optional per-entry fields: 'animation' (action name, default ISL_<GLOSS>), 'source' (reference URL / note), 'not_tags'.",
+  "Edit this file freely. Add words to 'words' for synonyms; add new glosses for new signs.",
+  "Optional per-entry field 'only_pos': list of spaCy coarse POS tags (ADP, ADV, CCONJ...) - the entry only matches a word used with that part of speech (so 'to' the preposition matches, 'to' in 'want to pay' does not)."
+ ],
+ "signs": {
+  "WHAT": {
+   "words": [
+    "what"
+   ],
+   "cat": "wh",
+   "status": "unverified"
+  },
+  "WHO": {
+   "words": [
+    "who",
+    "whom"
+   ],
+   "cat": "wh",
+   "status": "unverified"
+  },
+  "WHOSE": {
+   "words": [
+    "whose"
+   ],
+   "cat": "wh",
+   "status": "unverified"
+  },
+  "WHERE": {
+   "words": [
+    "where"
+   ],
+   "cat": "wh",
+   "status": "unverified"
+  },
+  "WHEN": {
+   "words": [
+    "when"
+   ],
+   "cat": "wh",
+   "status": "unverified"
+  },
+  "WHY": {
+   "words": [
+    "why"
+   ],
+   "cat": "wh",
+   "status": "unverified"
+  },
+  "HOW": {
+   "words": [
+    "how"
+   ],
+   "cat": "wh",
+   "status": "unverified"
+  },
+  "WHICH": {
+   "words": [
+    "which"
+   ],
+   "cat": "wh",
+   "status": "unverified"
+  },
+  "HOW-MUCH": {
+   "words": [
+    "how much"
+   ],
+   "cat": "wh",
+   "status": "unverified"
+  },
+  "HOW-MANY": {
+   "words": [
+    "how many"
+   ],
+   "cat": "wh",
+   "status": "unverified"
+  },
+  "ME": {
+   "words": [
+    "i",
+    "me"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "MY": {
+   "words": [
+    "my",
+    "mine"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "YOU": {
+   "words": [
+    "you"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "YOUR": {
+   "words": [
+    "your",
+    "yours"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "WE": {
+   "words": [
+    "we",
+    "us"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "OUR": {
+   "words": [
+    "our",
+    "ours"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "HE": {
+   "words": [
+    "he",
+    "him"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "SHE": {
+   "words": [
+    "she"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "HIS": {
+   "words": [
+    "his"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "HER": {
+   "words": [
+    "her",
+    "hers"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "THEY": {
+   "words": [
+    "they",
+    "them"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "THEIR": {
+   "words": [
+    "their",
+    "theirs"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "THIS": {
+   "words": [
+    "this"
+   ],
+   "cat": "dem",
+   "status": "unverified",
+   "not_tags": [
+    "WDT",
+    "IN"
+   ]
+  },
+  "THAT": {
+   "words": [
+    "that"
+   ],
+   "cat": "dem",
+   "status": "unverified",
+   "not_tags": [
+    "WDT",
+    "IN"
+   ]
+  },
+  "HERE": {
+   "words": [
+    "here"
+   ],
+   "cat": "place",
+   "status": "unverified"
+  },
+  "THERE": {
+   "words": [
+    "there"
+   ],
+   "cat": "place",
+   "status": "unverified"
+  },
+  "HELLO": {
+   "words": [
+    "hello",
+    "hi"
+   ],
+   "cat": "greeting",
+   "status": "unverified"
+  },
+  "WELCOME": {
+   "words": [
+    "welcome"
+   ],
+   "cat": "greeting",
+   "status": "unverified"
+  },
+  "THANK-YOU": {
+   "words": [
+    "thank you",
+    "thanks"
+   ],
+   "cat": "greeting",
+   "status": "unverified"
+  },
+  "SORRY": {
+   "words": [
+    "sorry"
+   ],
+   "cat": "greeting",
+   "status": "unverified"
+  },
+  "EXCUSE-ME": {
+   "words": [
+    "excuse me"
+   ],
+   "cat": "greeting",
+   "status": "unverified"
+  },
+  "PLEASE": {
+   "words": [
+    "please"
+   ],
+   "cat": "polite",
+   "status": "unverified"
+  },
+  "GOOD-MORNING": {
+   "words": [
+    "good morning"
+   ],
+   "cat": "greeting",
+   "status": "unverified"
+  },
+  "GOOD-AFTERNOON": {
+   "words": [
+    "good afternoon"
+   ],
+   "cat": "greeting",
+   "status": "unverified"
+  },
+  "GOOD-EVENING": {
+   "words": [
+    "good evening"
+   ],
+   "cat": "greeting",
+   "status": "unverified"
+  },
+  "GOOD-NIGHT": {
+   "words": [
+    "good night"
+   ],
+   "cat": "greeting",
+   "status": "unverified"
+  },
+  "BYE": {
+   "words": [
+    "bye",
+    "goodbye"
+   ],
+   "cat": "greeting",
+   "status": "unverified"
+  },
+  "YES": {
+   "words": [
+    "yes"
+   ],
+   "cat": "answer",
+   "status": "unverified"
+  },
+  "NO": {
+   "words": [
+    "no"
+   ],
+   "cat": "answer",
+   "status": "unverified"
+  },
+  "NOT": {
+   "words": [
+    "not",
+    "n't",
+    "never"
+   ],
+   "cat": "negation",
+   "status": "unverified"
+  },
+  "CAN": {
+   "words": [
+    "can",
+    "could"
+   ],
+   "cat": "modal",
+   "status": "unverified"
+  },
+  "MUST": {
+   "words": [
+    "must"
+   ],
+   "cat": "modal",
+   "status": "unverified"
+  },
+  "SHOULD": {
+   "words": [
+    "should"
+   ],
+   "cat": "modal",
+   "status": "unverified"
+  },
+  "MAY": {
+   "words": [
+    "may",
+    "might"
+   ],
+   "cat": "modal",
+   "status": "unverified"
+  },
+  "WANT": {
+   "words": [
+    "want",
+    "wish"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "NEED": {
+   "words": [
+    "need"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "GO": {
+   "words": [
+    "go"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "COME": {
+   "words": [
+    "come"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "GIVE": {
+   "words": [
+    "give"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "TAKE": {
+   "words": [
+    "take"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "GET": {
+   "words": [
+    "get",
+    "receive",
+    "obtain"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "SHOW": {
+   "words": [
+    "show"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "SEE": {
+   "words": [
+    "see",
+    "look"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "KNOW": {
+   "words": [
+    "know"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "UNDERSTAND": {
+   "words": [
+    "understand"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "HELP": {
+   "words": [
+    "help"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "PAY": {
+   "words": [
+    "pay"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "BUY": {
+   "words": [
+    "buy",
+    "purchase"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "APPLY": {
+   "words": [
+    "apply"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "FILL": {
+   "words": [
+    "fill",
+    "fill out",
+    "fill in"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "WAIT": {
+   "words": [
+    "wait"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "OPEN": {
+   "words": [
+    "open"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "CLOSE": {
+   "words": [
+    "close",
+    "shut"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "START": {
+   "words": [
+    "start",
+    "begin"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "FINISH": {
+   "words": [
+    "finish",
+    "complete"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "STOP": {
+   "words": [
+    "stop"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "REPEAT": {
+   "words": [
+    "repeat"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "SAY": {
+   "words": [
+    "say",
+    "tell"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "SPEAK": {
+   "words": [
+    "speak",
+    "talk"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "LIKE": {
+   "words": [
+    "like"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "LIVE": {
+   "words": [
+    "live"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "WORK": {
+   "words": [
+    "work"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "EAT": {
+   "words": [
+    "eat"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "DRINK": {
+   "words": [
+    "drink"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "SIT": {
+   "words": [
+    "sit"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "MEET": {
+   "words": [
+    "meet"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "CALL": {
+   "words": [
+    "call"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "USE": {
+   "words": [
+    "use"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "CHECK": {
+   "words": [
+    "check"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "SUBMIT": {
+   "words": [
+    "submit"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "COLLECT": {
+   "words": [
+    "collect"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "CANCEL": {
+   "words": [
+    "cancel"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "CHANGE": {
+   "words": [
+    "change"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "FIND": {
+   "words": [
+    "find"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "ARRIVE": {
+   "words": [
+    "arrive",
+    "reach"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "LEAVE": {
+   "words": [
+    "leave",
+    "depart"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "STAY": {
+   "words": [
+    "stay"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "TRAVEL": {
+   "words": [
+    "travel"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "HAVE": {
+   "words": [
+    "have"
+   ],
+   "cat": "verb",
+   "status": "unverified"
+  },
+  "NAME": {
+   "words": [
+    "name"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "AGE": {
+   "words": [
+    "age"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "ADDRESS": {
+   "words": [
+    "address"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "PHONE": {
+   "words": [
+    "phone",
+    "mobile"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "NUMBER": {
+   "words": [
+    "number"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "FORM": {
+   "words": [
+    "form",
+    "application"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "DOCUMENT": {
+   "words": [
+    "document"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "CARD": {
+   "words": [
+    "card"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "ID-CARD": {
+   "words": [
+    "id card",
+    "identity card",
+    "id"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "LICENSE": {
+   "words": [
+    "license",
+    "licence"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "DRIVING-LICENSE": {
+   "words": [
+    "driving license",
+    "driving licence",
+    "driver license",
+    "driver licence"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "RATION-CARD": {
+   "words": [
+    "ration card"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "PASSPORT": {
+   "words": [
+    "passport"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "TICKET": {
+   "words": [
+    "ticket"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "MONEY": {
+   "words": [
+    "money"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "FEE": {
+   "words": [
+    "fee"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "PRICE": {
+   "words": [
+    "price",
+    "cost"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "BILL": {
+   "words": [
+    "bill"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "BANK": {
+   "words": [
+    "bank"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "HOSPITAL": {
+   "words": [
+    "hospital"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "DOCTOR": {
+   "words": [
+    "doctor"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "MEDICINE": {
+   "words": [
+    "medicine"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "OFFICE": {
+   "words": [
+    "office"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "BUS": {
+   "words": [
+    "bus"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "TRAIN": {
+   "words": [
+    "train"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "BUS-STOP": {
+   "words": [
+    "bus stop",
+    "bus stand"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "STATION": {
+   "words": [
+    "station"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "TOILET": {
+   "words": [
+    "toilet",
+    "restroom",
+    "washroom"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "WATER": {
+   "words": [
+    "water"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "FOOD": {
+   "words": [
+    "food"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "POLICE": {
+   "words": [
+    "police"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "SCHOOL": {
+   "words": [
+    "school"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "HOME": {
+   "words": [
+    "home",
+    "house"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "FAMILY": {
+   "words": [
+    "family"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "FRIEND": {
+   "words": [
+    "friend"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "PERSON": {
+   "words": [
+    "person"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "MAN": {
+   "words": [
+    "man"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "WOMAN": {
+   "words": [
+    "woman"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "CHILD": {
+   "words": [
+    "child",
+    "kid",
+    "children"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "PROBLEM": {
+   "words": [
+    "problem"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "QUESTION": {
+   "words": [
+    "question"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "ANSWER": {
+   "words": [
+    "answer"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "QUEUE": {
+   "words": [
+    "queue",
+    "line"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "COUNTER": {
+   "words": [
+    "counter",
+    "window"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "SERVICE": {
+   "words": [
+    "service"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "INFORMATION": {
+   "words": [
+    "information"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "PHOTO": {
+   "words": [
+    "photo",
+    "picture"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "ELECTRICITY": {
+   "words": [
+    "electricity"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "GOOD": {
+   "words": [
+    "good"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "BAD": {
+   "words": [
+    "bad"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "BIG": {
+   "words": [
+    "big",
+    "large"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "SMALL": {
+   "words": [
+    "small",
+    "little"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "NEW": {
+   "words": [
+    "new"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "OLD": {
+   "words": [
+    "old"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "MORE": {
+   "words": [
+    "more"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "LESS": {
+   "words": [
+    "less"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "MANY": {
+   "words": [
+    "many"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "ALL": {
+   "words": [
+    "all"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "SOME": {
+   "words": [
+    "some"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "SLOW": {
+   "words": [
+    "slow",
+    "slowly"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "FAST": {
+   "words": [
+    "fast",
+    "quick",
+    "quickly"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "AGAIN": {
+   "words": [
+    "again"
+   ],
+   "cat": "adv",
+   "status": "unverified"
+  },
+  "NEAR": {
+   "words": [
+    "near",
+    "nearby"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "NEAREST": {
+   "words": [
+    "nearest"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "FAR": {
+   "words": [
+    "far"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "LEFT": {
+   "words": [
+    "left"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "RIGHT": {
+   "words": [
+    "right"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "STRAIGHT": {
+   "words": [
+    "straight"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "FREE": {
+   "words": [
+    "free"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "TODAY": {
+   "words": [
+    "today"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "TOMORROW": {
+   "words": [
+    "tomorrow"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "YESTERDAY": {
+   "words": [
+    "yesterday"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "NOW": {
+   "words": [
+    "now"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "TONIGHT": {
+   "words": [
+    "tonight"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "MORNING": {
+   "words": [
+    "morning"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "AFTERNOON": {
+   "words": [
+    "afternoon"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "EVENING": {
+   "words": [
+    "evening"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "NIGHT": {
+   "words": [
+    "night"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "NEXT": {
+   "words": [
+    "next"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "LAST": {
+   "words": [
+    "last"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "BEFORE": {
+   "words": [
+    "before"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "AFTER": {
+   "words": [
+    "after"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "LATER": {
+   "words": [
+    "later"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "EARLY": {
+   "words": [
+    "early"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "LATE": {
+   "words": [
+    "late"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "WEEK": {
+   "words": [
+    "week"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "MONTH": {
+   "words": [
+    "month"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "YEAR": {
+   "words": [
+    "year"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "DAY": {
+   "words": [
+    "day"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "HOUR": {
+   "words": [
+    "hour"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "MINUTE": {
+   "words": [
+    "minute"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "TIME": {
+   "words": [
+    "time"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "DATE": {
+   "words": [
+    "date"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "PM": {
+   "words": [
+    "pm",
+    "p.m."
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "AM": {
+   "words": [
+    "a.m.",
+    "am"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "MONDAY": {
+   "words": [
+    "monday"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "TUESDAY": {
+   "words": [
+    "tuesday"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "WEDNESDAY": {
+   "words": [
+    "wednesday"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "THURSDAY": {
+   "words": [
+    "thursday"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "FRIDAY": {
+   "words": [
+    "friday"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "SATURDAY": {
+   "words": [
+    "saturday"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "SUNDAY": {
+   "words": [
+    "sunday"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "0": {
+   "words": [
+    "zero",
+    "0"
+   ],
+   "cat": "number",
+   "status": "unverified"
+  },
+  "1": {
+   "words": [
+    "one",
+    "1"
+   ],
+   "cat": "number",
+   "status": "unverified"
+  },
+  "2": {
+   "words": [
+    "two",
+    "2"
+   ],
+   "cat": "number",
+   "status": "unverified"
+  },
+  "3": {
+   "words": [
+    "three",
+    "3"
+   ],
+   "cat": "number",
+   "status": "unverified"
+  },
+  "4": {
+   "words": [
+    "four",
+    "4"
+   ],
+   "cat": "number",
+   "status": "unverified"
+  },
+  "5": {
+   "words": [
+    "five",
+    "5"
+   ],
+   "cat": "number",
+   "status": "unverified"
+  },
+  "6": {
+   "words": [
+    "six",
+    "6"
+   ],
+   "cat": "number",
+   "status": "unverified"
+  },
+  "7": {
+   "words": [
+    "seven",
+    "7"
+   ],
+   "cat": "number",
+   "status": "unverified"
+  },
+  "8": {
+   "words": [
+    "eight",
+    "8"
+   ],
+   "cat": "number",
+   "status": "unverified"
+  },
+  "9": {
+   "words": [
+    "nine",
+    "9"
+   ],
+   "cat": "number",
+   "status": "unverified"
+  },
+  "10": {
+   "words": [
+    "ten",
+    "10"
+   ],
+   "cat": "number",
+   "status": "unverified"
+  },
+  "IF": {
+   "words": [
+    "if"
+   ],
+   "cat": "conj",
+   "status": "unverified"
+  },
+  "BECAUSE": {
+   "words": [
+    "because"
+   ],
+   "cat": "conj",
+   "status": "unverified"
+  },
+  "WITH": {
+   "words": [
+    "with"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "WITHOUT": {
+   "words": [
+    "without"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "FOR": {
+   "words": [
+    "for"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "TO": {
+   "words": [
+    "to"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "FROM": {
+   "words": [
+    "from"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "IN": {
+   "words": [
+    "in"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "ON": {
+   "words": [
+    "on"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "UNDER": {
+   "words": [
+    "under"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "BEHIND": {
+   "words": [
+    "behind"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "BETWEEN": {
+   "words": [
+    "between"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "AT": {
+   "words": [
+    "at"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "INSIDE": {
+   "words": [
+    "inside"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP",
+    "ADV"
+   ]
+  },
+  "OUTSIDE": {
+   "words": [
+    "outside"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP",
+    "ADV"
+   ]
+  },
+  "ABOUT": {
+   "words": [
+    "about"
+   ],
+   "cat": "prep",
+   "status": "unverified",
+   "only_pos": [
+    "ADP"
+   ]
+  },
+  "OR": {
+   "words": [
+    "or"
+   ],
+   "cat": "conj",
+   "status": "unverified",
+   "only_pos": [
+    "CCONJ"
+   ]
+  },
+  "BUT": {
+   "words": [
+    "but"
+   ],
+   "cat": "conj",
+   "status": "unverified",
+   "only_pos": [
+    "CCONJ"
+   ]
+  },
+  "UNLESS": {
+   "words": [
+    "unless"
+   ],
+   "cat": "conj",
+   "status": "unverified"
+  },
+  "UNTIL": {
+   "words": [
+    "until",
+    "till"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "SINCE": {
+   "words": [
+    "since"
+   ],
+   "cat": "time",
+   "status": "unverified"
+  },
+  "WHILE": {
+   "words": [
+    "while"
+   ],
+   "cat": "conj",
+   "status": "unverified",
+   "only_pos": [
+    "SCONJ"
+   ]
+  },
+  "ALTHOUGH": {
+   "words": [
+    "although",
+    "though"
+   ],
+   "cat": "conj",
+   "status": "unverified"
+  },
+  "VERY": {
+   "words": [
+    "very",
+    "really",
+    "extremely"
+   ],
+   "cat": "adv",
+   "status": "unverified",
+   "only_pos": [
+    "ADV"
+   ]
+  },
+  "ALSO": {
+   "words": [
+    "also"
+   ],
+   "cat": "adv",
+   "status": "unverified"
+  },
+  "TOO": {
+   "words": [
+    "too"
+   ],
+   "cat": "adv",
+   "status": "unverified"
+  },
+  "ONLY": {
+   "words": [
+    "only"
+   ],
+   "cat": "adv",
+   "status": "unverified"
+  },
+  "EVERYONE": {
+   "words": [
+    "everyone",
+    "everybody"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "SOMEONE": {
+   "words": [
+    "someone",
+    "somebody"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "SOMETHING": {
+   "words": [
+    "something"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "ANYTHING": {
+   "words": [
+    "anything"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "NOTHING": {
+   "words": [
+    "nothing"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "NOBODY": {
+   "words": [
+    "nobody",
+    "no one"
+   ],
+   "cat": "pronoun",
+   "status": "unverified"
+  },
+  "ANY": {
+   "words": [
+    "any"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "EVERY": {
+   "words": [
+    "every",
+    "each"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "BOTH": {
+   "words": [
+    "both"
+   ],
+   "cat": "adj",
+   "status": "unverified"
+  },
+  "ROOM": {
+   "words": [
+    "room"
+   ],
+   "cat": "noun",
+   "status": "unverified"
+  },
+  "ABOVE": {
+   "words": [
+    "above"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ABSORB": {
+   "words": [
+    "absorb"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ACCEPT": {
+   "words": [
+    "accept"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ACCESS": {
+   "words": [
+    "access"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ACCIDENT": {
+   "words": [
+    "accident"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ACCUSE": {
+   "words": [
+    "accuse"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ACHAKAN": {
+   "words": [
+    "achakan"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ACROSS": {
+   "words": [
+    "across"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ACT": {
+   "words": [
+    "act"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ACTING": {
+   "words": [
+    "acting"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ACTIVE": {
+   "words": [
+    "active"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ACTOR": {
+   "words": [
+    "actor"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ACTRESS": {
+   "words": [
+    "actress"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ADD": {
+   "words": [
+    "add"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ADVICE": {
+   "words": [
+    "advice"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ADVISE": {
+   "words": [
+    "advise"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AEROPLANE": {
+   "words": [
+    "aeroplane"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AFRAID": {
+   "words": [
+    "afraid"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AFRICA": {
+   "words": [
+    "africa"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AGREE": {
+   "words": [
+    "agree"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ALIVE": {
+   "words": [
+    "alive"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ALL-DAY": {
+   "words": [
+    "all day"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ALL-OVER": {
+   "words": [
+    "all over"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ALLAH": {
+   "words": [
+    "allah"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ALLOW": {
+   "words": [
+    "allow"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ALMIRAH": {
+   "words": [
+    "almirah"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ALONE": {
+   "words": [
+    "alone"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ALWAYS": {
+   "words": [
+    "always"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AMBULANCE": {
+   "words": [
+    "ambulance"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AMERICA": {
+   "words": [
+    "america"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AMONG": {
+   "words": [
+    "among"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ANDHRA-PRADESH": {
+   "words": [
+    "andhra pradesh"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ANGEL": {
+   "words": [
+    "angel"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ANGRY": {
+   "words": [
+    "angry"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ANNOUNCE": {
+   "words": [
+    "announce"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "APPEAR": {
+   "words": [
+    "appear"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "APPLE": {
+   "words": [
+    "apple"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "APPOINTMENT": {
+   "words": [
+    "appointment"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AREA": {
+   "words": [
+    "area"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ARGUE": {
+   "words": [
+    "argue"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AROUND": {
+   "words": [
+    "around"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ARRANGE": {
+   "words": [
+    "arrange"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ARREST": {
+   "words": [
+    "arrest"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ART": {
+   "words": [
+    "art"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ASIA": {
+   "words": [
+    "asia"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ASSAM": {
+   "words": [
+    "assam"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ATTEND": {
+   "words": [
+    "attend"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AUDIOLOGIST": {
+   "words": [
+    "audiologist"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AUDITORIUM": {
+   "words": [
+    "auditorium"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AUSTRALIA": {
+   "words": [
+    "australia"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AUSTRIA": {
+   "words": [
+    "austria"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AUTORICKSHAW": {
+   "words": [
+    "autorickshaw"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AVAILABLE": {
+   "words": [
+    "available"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AVOID": {
+   "words": [
+    "avoid"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "AXE": {
+   "words": [
+    "axe"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BADMINTON": {
+   "words": [
+    "badminton"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BAG": {
+   "words": [
+    "bag"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BAKE": {
+   "words": [
+    "bake"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BANDAGE": {
+   "words": [
+    "bandage"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BASKETBALL": {
+   "words": [
+    "basketball"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BAT": {
+   "words": [
+    "bat"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BATH": {
+   "words": [
+    "bath"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BEAK": {
+   "words": [
+    "beak"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BEAR-WITH-IT": {
+   "words": [
+    "bear with it"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BEAT": {
+   "words": [
+    "beat"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BEAUTIFUL": {
+   "words": [
+    "beautiful"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BECOME": {
+   "words": [
+    "become"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BELGIUM": {
+   "words": [
+    "belgium"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BELL": {
+   "words": [
+    "bell"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BELOW": {
+   "words": [
+    "below"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BENCH": {
+   "words": [
+    "bench"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BEND": {
+   "words": [
+    "bend"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BENEFIT": {
+   "words": [
+    "benefit"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BERTH": {
+   "words": [
+    "berth"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BEST": {
+   "words": [
+    "best"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BETTER": {
+   "words": [
+    "better"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BHAGAT": {
+   "words": [
+    "bhagat"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BHANGRA": {
+   "words": [
+    "bhangra"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BIBLE": {
+   "words": [
+    "bible"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BIRD": {
+   "words": [
+    "bird"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BLACK": {
+   "words": [
+    "black"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BLACK-BOARD": {
+   "words": [
+    "black board"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BLOW": {
+   "words": [
+    "blow"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BLUE": {
+   "words": [
+    "blue"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BOAT": {
+   "words": [
+    "boat"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BODY": {
+   "words": [
+    "body"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BOGIES": {
+   "words": [
+    "bogies"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BOIL": {
+   "words": [
+    "boil"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BOOK": {
+   "words": [
+    "book"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BORROW": {
+   "words": [
+    "borrow"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BOWL": {
+   "words": [
+    "bowl"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BOXING": {
+   "words": [
+    "boxing"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BOY": {
+   "words": [
+    "boy"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BREAK": {
+   "words": [
+    "break"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BRIDGE": {
+   "words": [
+    "bridge"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BRIGHTON": {
+   "words": [
+    "brighton"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BRING": {
+   "words": [
+    "bring"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BRITAIN": {
+   "words": [
+    "britain"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BROOM": {
+   "words": [
+    "broom"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BROWN": {
+   "words": [
+    "brown"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BRUSH": {
+   "words": [
+    "brush"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BUDH-POORNIMA": {
+   "words": [
+    "budh poornima"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BUILDING": {
+   "words": [
+    "building"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BULB": {
+   "words": [
+    "bulb"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BULLOCK-CART": {
+   "words": [
+    "bullock cart"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "BUSY": {
+   "words": [
+    "busy"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CABBAGE": {
+   "words": [
+    "cabbage"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CALCULATOR": {
+   "words": [
+    "calculator"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CANNOT": {
+   "words": [
+    "cannot"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CAR": {
+   "words": [
+    "car"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CARPENTER": {
+   "words": [
+    "carpenter"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CARROM": {
+   "words": [
+    "carrom"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CARROT": {
+   "words": [
+    "carrot"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CARRY": {
+   "words": [
+    "carry"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CATCH": {
+   "words": [
+    "catch"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CAULIFLOWER": {
+   "words": [
+    "cauliflower"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CEMENT": {
+   "words": [
+    "cement"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CENTER": {
+   "words": [
+    "center"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CERTIFICATE": {
+   "words": [
+    "certificate"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CHAIR": {
+   "words": [
+    "chair"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CHALK": {
+   "words": [
+    "chalk"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CHANGE-MIND": {
+   "words": [
+    "change mind"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CHASE": {
+   "words": [
+    "chase"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CHEMISTRY": {
+   "words": [
+    "chemistry"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CHEQUE": {
+   "words": [
+    "cheque"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CHESS": {
+   "words": [
+    "chess"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CHILLY": {
+   "words": [
+    "chilly"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CHRISTIAN": {
+   "words": [
+    "christian"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CHRISTMAS": {
+   "words": [
+    "christmas"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CHURCH": {
+   "words": [
+    "church"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CINEMA": {
+   "words": [
+    "cinema"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CIRCLE": {
+   "words": [
+    "circle"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CIRCUS": {
+   "words": [
+    "circus"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CLAP": {
+   "words": [
+    "clap"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CLASS": {
+   "words": [
+    "class"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CLASSROOM": {
+   "words": [
+    "classroom"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CLERK": {
+   "words": [
+    "clerk"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CLICK": {
+   "words": [
+    "click"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CLIMB": {
+   "words": [
+    "climb"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CLINIC": {
+   "words": [
+    "clinic"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CLOUD": {
+   "words": [
+    "cloud"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CLOWN": {
+   "words": [
+    "clown"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COBBLER": {
+   "words": [
+    "cobbler"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COLLEGE": {
+   "words": [
+    "college"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COLOUR": {
+   "words": [
+    "colour",
+    "colours"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COME-OVER": {
+   "words": [
+    "come over"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COME-TO-YOU": {
+   "words": [
+    "come to you"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COMMUNICATE": {
+   "words": [
+    "communicate"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COMMUNICATION": {
+   "words": [
+    "communication"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COMPARE": {
+   "words": [
+    "compare"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COMPASS": {
+   "words": [
+    "compass"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COMPLAIN": {
+   "words": [
+    "complain"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COMPLAINT": {
+   "words": [
+    "complaint"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COMPUTER": {
+   "words": [
+    "computer"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CONCENTRATE": {
+   "words": [
+    "concentrate"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CONFUSE": {
+   "words": [
+    "confuse"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CONGRATULATIONS": {
+   "words": [
+    "congratulations"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CONTINUE": {
+   "words": [
+    "continue"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CONTROL": {
+   "words": [
+    "control"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COOK": {
+   "words": [
+    "cook"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COOLIE": {
+   "words": [
+    "coolie"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COPY": {
+   "words": [
+    "copy"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CORRECT": {
+   "words": [
+    "correct"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COUNT": {
+   "words": [
+    "count"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "COVER": {
+   "words": [
+    "cover"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CRASH": {
+   "words": [
+    "crash"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CREAM": {
+   "words": [
+    "cream"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CRICKET": {
+   "words": [
+    "cricket"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CRITICIZE": {
+   "words": [
+    "criticize"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CROW": {
+   "words": [
+    "crow"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CRY": {
+   "words": [
+    "cry"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CUCUMBER": {
+   "words": [
+    "cucumber"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CUP": {
+   "words": [
+    "cup"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CUT": {
+   "words": [
+    "cut"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "CYCLE": {
+   "words": [
+    "cycle"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DEAF": {
+   "words": [
+    "deaf"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DECREASE": {
+   "words": [
+    "decrease"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DELETE": {
+   "words": [
+    "delete"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DEPT": {
+   "words": [
+    "dept"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DESK": {
+   "words": [
+    "desk"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DEVELOP": {
+   "words": [
+    "develop"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DIFFERENCES": {
+   "words": [
+    "differences"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DIFFERENT": {
+   "words": [
+    "different"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DIFFICULT": {
+   "words": [
+    "difficult"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DISCUSS": {
+   "words": [
+    "discuss"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DIVIDE": {
+   "words": [
+    "divide"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DO-NOT-LIKE": {
+   "words": [
+    "do not like"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DOWN": {
+   "words": [
+    "down"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DRAW": {
+   "words": [
+    "draw"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DREAM": {
+   "words": [
+    "dream"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "DRINKING": {
+   "words": [
+    "drinking"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EASY": {
+   "words": [
+    "easy"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EDUCATION": {
+   "words": [
+    "education"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EID": {
+   "words": [
+    "eid"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ELECTRICIAN": {
+   "words": [
+    "electrician"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EMAIL": {
+   "words": [
+    "email"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EMPTY": {
+   "words": [
+    "empty"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ENCOURAGE": {
+   "words": [
+    "encourage"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ENGINE": {
+   "words": [
+    "engine"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ENGLAND": {
+   "words": [
+    "england"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ENGLISH": {
+   "words": [
+    "english"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ENJOY": {
+   "words": [
+    "enjoy"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ENTER": {
+   "words": [
+    "enter"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EQUAL": {
+   "words": [
+    "equal"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ERASER": {
+   "words": [
+    "eraser"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ESCAPE": {
+   "words": [
+    "escape"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ESSAY": {
+   "words": [
+    "essay"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EVERY-YEAR": {
+   "words": [
+    "every year"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EXAM": {
+   "words": [
+    "exam"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EXAMINATION": {
+   "words": [
+    "examination"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EXAMINE": {
+   "words": [
+    "examine"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EXAMPLE": {
+   "words": [
+    "example"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EXPENSIVE": {
+   "words": [
+    "expensive"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EXPERIENCE": {
+   "words": [
+    "experience"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "EYELASH": {
+   "words": [
+    "eyelash"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FACTORY": {
+   "words": [
+    "factory"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FALL": {
+   "words": [
+    "fall"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FARMER": {
+   "words": [
+    "farmer"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FAT": {
+   "words": [
+    "fat"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FATHER": {
+   "words": [
+    "father"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FEAR": {
+   "words": [
+    "fear"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FEED": {
+   "words": [
+    "feed"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FEEL": {
+   "words": [
+    "feel"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FEW": {
+   "words": [
+    "few"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FIGHT": {
+   "words": [
+    "fight"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FLOOD": {
+   "words": [
+    "flood"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FLOOR": {
+   "words": [
+    "floor"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FLY": {
+   "words": [
+    "fly"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FOREVER": {
+   "words": [
+    "forever"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FORGIVE": {
+   "words": [
+    "forgive"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "FRANCE": {
+   "words": [
+    "france"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "GERMANY": {
+   "words": [
+    "germany"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "GIRL": {
+   "words": [
+    "girl"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "GOLD": {
+   "words": [
+    "gold"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "GREECE": {
+   "words": [
+    "greece"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "GREEN": {
+   "words": [
+    "green"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "GREY": {
+   "words": [
+    "grey"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HANG": {
+   "words": [
+    "hang"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HARD-OF-HEARING": {
+   "words": [
+    "hard of hearing"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HAVE-A-LOOK": {
+   "words": [
+    "have a look"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HEARING": {
+   "words": [
+    "hearing"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HILL": {
+   "words": [
+    "hill"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HIMSELF": {
+   "words": [
+    "himself"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HINDI": {
+   "words": [
+    "hindi"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HINDU": {
+   "words": [
+    "hindu"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HIRE": {
+   "words": [
+    "hire"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HOCKEY": {
+   "words": [
+    "hockey"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HOLD": {
+   "words": [
+    "hold"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HOLLAND": {
+   "words": [
+    "holland"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HOW-ARE-YOU": {
+   "words": [
+    "how are you"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "HUNGRY": {
+   "words": [
+    "hungry"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "IDEA": {
+   "words": [
+    "idea"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "IGNORE": {
+   "words": [
+    "ignore"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "IMPOSSIBLE": {
+   "words": [
+    "impossible"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "IMPROVE": {
+   "words": [
+    "improve"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "IN-FRONT-OF": {
+   "words": [
+    "in front of"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "INCREASE": {
+   "words": [
+    "increase"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "INFORM-US": {
+   "words": [
+    "inform us"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "INJECTION": {
+   "words": [
+    "injection"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "INTERNET": {
+   "words": [
+    "internet"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "INTERPRETER": {
+   "words": [
+    "interpreter"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ISSUES": {
+   "words": [
+    "issues"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "JAIN": {
+   "words": [
+    "jain"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "JANUARY": {
+   "words": [
+    "january"
+   ],
+   "cat": "time",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "JEALOUS": {
+   "words": [
+    "jealous"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "JEEP": {
+   "words": [
+    "jeep"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "JOIN": {
+   "words": [
+    "join"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "JUG": {
+   "words": [
+    "jug"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "JUMP": {
+   "words": [
+    "jump"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "JUNE": {
+   "words": [
+    "june"
+   ],
+   "cat": "time",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "JUST-A-MOMENT": {
+   "words": [
+    "just a moment"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "KANNADA": {
+   "words": [
+    "kannada"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "KANPUR": {
+   "words": [
+    "kanpur"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "KARATE": {
+   "words": [
+    "karate"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "KEEP": {
+   "words": [
+    "keep"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "KERALA": {
+   "words": [
+    "kerala"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "KEY": {
+   "words": [
+    "key"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "KEYBOARD": {
+   "words": [
+    "keyboard"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "KITE": {
+   "words": [
+    "kite"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "KNOW-WELL": {
+   "words": [
+    "know well"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "KNOWLEDGE": {
+   "words": [
+    "knowledge"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "KOLI": {
+   "words": [
+    "koli"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LABORATORY": {
+   "words": [
+    "laboratory"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LADDER": {
+   "words": [
+    "ladder"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LANGUAGES": {
+   "words": [
+    "languages"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LAUGH": {
+   "words": [
+    "laugh"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LEAD": {
+   "words": [
+    "lead"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LEAK": {
+   "words": [
+    "leak"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LEARN": {
+   "words": [
+    "learn"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LECTURER": {
+   "words": [
+    "lecturer"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LEND": {
+   "words": [
+    "lend"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LET-ME-KNOW": {
+   "words": [
+    "let me know"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LETTER": {
+   "words": [
+    "letter"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LEVEL": {
+   "words": [
+    "level"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LIBRARY": {
+   "words": [
+    "library"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LIST": {
+   "words": [
+    "list"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LITTER": {
+   "words": [
+    "litter"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LOCK": {
+   "words": [
+    "lock"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LONG": {
+   "words": [
+    "long"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LORRY": {
+   "words": [
+    "lorry"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LOSE": {
+   "words": [
+    "lose"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LOSS": {
+   "words": [
+    "loss"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LOTUS": {
+   "words": [
+    "lotus"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LOUD": {
+   "words": [
+    "loud"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "LOVE": {
+   "words": [
+    "love"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "MANGO": {
+   "words": [
+    "mango"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "MANNER": {
+   "words": [
+    "manner"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "MARCH": {
+   "words": [
+    "march"
+   ],
+   "cat": "time",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "MARRIAGE": {
+   "words": [
+    "marriage"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "MAYBE": {
+   "words": [
+    "maybe"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "MIND": {
+   "words": [
+    "mind"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "MISTAKE": {
+   "words": [
+    "mistake"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "MOTHER": {
+   "words": [
+    "mother"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "NAGPUR": {
+   "words": [
+    "nagpur"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "NAILS": {
+   "words": [
+    "nails"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "NATIONAL": {
+   "words": [
+    "national"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "NEEDLE": {
+   "words": [
+    "needle"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "NEWS": {
+   "words": [
+    "news"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "NEXT-YEAR": {
+   "words": [
+    "next year"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "NICE": {
+   "words": [
+    "nice"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "NONE": {
+   "words": [
+    "none"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "NURSE": {
+   "words": [
+    "nurse"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "OFFER": {
+   "words": [
+    "offer"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "OFFICER": {
+   "words": [
+    "officer"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "OFTEN": {
+   "words": [
+    "often"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ONION": {
+   "words": [
+    "onion"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "OOTY": {
+   "words": [
+    "ooty"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "OPEN-DOORS": {
+   "words": [
+    "open doors"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "OPERATION": {
+   "words": [
+    "operation"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ORANGE": {
+   "words": [
+    "orange"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ORDER": {
+   "words": [
+    "order"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ORGANISE": {
+   "words": [
+    "organise"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "OURSELF": {
+   "words": [
+    "ourself"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "OUT": {
+   "words": [
+    "out"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "OVER": {
+   "words": [
+    "over"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "OWN": {
+   "words": [
+    "own"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PARANOID": {
+   "words": [
+    "paranoid"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PARTS": {
+   "words": [
+    "parts"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PEN": {
+   "words": [
+    "pen"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PHONE-ME": {
+   "words": [
+    "phone me"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PHONE-YOU": {
+   "words": [
+    "phone you"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PICK": {
+   "words": [
+    "pick"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PINK": {
+   "words": [
+    "pink"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PLAN": {
+   "words": [
+    "plan"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "POOR-YOU": {
+   "words": [
+    "poor you"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "POSSIBLE": {
+   "words": [
+    "possible"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "POT": {
+   "words": [
+    "pot"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "POUND": {
+   "words": [
+    "pound"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "POWER": {
+   "words": [
+    "power"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PRACTICE": {
+   "words": [
+    "practice"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PRAYER": {
+   "words": [
+    "prayer"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PRETEND": {
+   "words": [
+    "pretend"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PRINT": {
+   "words": [
+    "print"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PROFIT": {
+   "words": [
+    "profit"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PROVIDE": {
+   "words": [
+    "provide"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "PURPLE": {
+   "words": [
+    "purple"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "QUIET": {
+   "words": [
+    "quiet"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "QUOTE": {
+   "words": [
+    "quote"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "QURAN": {
+   "words": [
+    "quran"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "RAIN": {
+   "words": [
+    "rain"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "READ": {
+   "words": [
+    "read"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "READY": {
+   "words": [
+    "ready"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "RECEPTION": {
+   "words": [
+    "reception"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "RECTANGLE": {
+   "words": [
+    "rectangle"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "RED": {
+   "words": [
+    "red"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "REGIONS": {
+   "words": [
+    "regions"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "REGULAR": {
+   "words": [
+    "regular"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "REMIND": {
+   "words": [
+    "remind"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "REMOVE": {
+   "words": [
+    "remove"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "RESEARCH": {
+   "words": [
+    "research"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "RESPONSIBILITY": {
+   "words": [
+    "responsibility"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "RESPONSIBLE": {
+   "words": [
+    "responsible"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "RESULT": {
+   "words": [
+    "result"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ROOF": {
+   "words": [
+    "roof"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "RUN": {
+   "words": [
+    "run"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SAD": {
+   "words": [
+    "sad"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SAME": {
+   "words": [
+    "same"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SAVE": {
+   "words": [
+    "save"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SCIENCE": {
+   "words": [
+    "science"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SCOTLAND": {
+   "words": [
+    "scotland"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SCREEN": {
+   "words": [
+    "screen"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SEARCH": {
+   "words": [
+    "search"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SEND": {
+   "words": [
+    "send"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SEWING-MACHINE": {
+   "words": [
+    "sewing machine"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SHAKE": {
+   "words": [
+    "shake"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SHORT": {
+   "words": [
+    "short"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SIGN": {
+   "words": [
+    "sign"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SILVER": {
+   "words": [
+    "silver"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SIT-AND-MEET": {
+   "words": [
+    "sit and meet"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SOFT": {
+   "words": [
+    "soft"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SPELLING": {
+   "words": [
+    "spelling"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "STUBBORN": {
+   "words": [
+    "stubborn"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "SWITZERLAND": {
+   "words": [
+    "switzerland"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TABLA": {
+   "words": [
+    "tabla"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TABLE": {
+   "words": [
+    "table"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TABLET": {
+   "words": [
+    "tablet"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TAILOR": {
+   "words": [
+    "tailor"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TALL": {
+   "words": [
+    "tall"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TAMIL": {
+   "words": [
+    "tamil"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TAP": {
+   "words": [
+    "tap"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TASTE": {
+   "words": [
+    "taste"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TAXI": {
+   "words": [
+    "taxi"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TEACH": {
+   "words": [
+    "teach"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TEACH-ME": {
+   "words": [
+    "teach me"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TEACH-YOU": {
+   "words": [
+    "teach you"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TEACHER": {
+   "words": [
+    "teacher"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TEAR": {
+   "words": [
+    "tear"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TEASE": {
+   "words": [
+    "tease"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TEAT": {
+   "words": [
+    "teat"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TECHNICAL": {
+   "words": [
+    "technical"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TEETH": {
+   "words": [
+    "teeth"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TEMPERATURE": {
+   "words": [
+    "temperature"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TEMPLE": {
+   "words": [
+    "temple"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TENNIS": {
+   "words": [
+    "tennis"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THEIF": {
+   "words": [
+    "theif"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THEMSELVES": {
+   "words": [
+    "themselves"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THEN": {
+   "words": [
+    "then"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THERMOMETER": {
+   "words": [
+    "thermometer"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THERMUS": {
+   "words": [
+    "thermus"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THESE": {
+   "words": [
+    "these"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THINK": {
+   "words": [
+    "think"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THIRSTY": {
+   "words": [
+    "thirsty"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THORN": {
+   "words": [
+    "thorn"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THOSE": {
+   "words": [
+    "those"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THREAD": {
+   "words": [
+    "thread"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THROW": {
+   "words": [
+    "throw"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THUMB": {
+   "words": [
+    "thumb"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "THUMB-UP": {
+   "words": [
+    "thumb up"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TICKET-CHECKER": {
+   "words": [
+    "ticket checker"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TIE": {
+   "words": [
+    "tie"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TIFFIN-BOX": {
+   "words": [
+    "tiffin box"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TIGHT": {
+   "words": [
+    "tight"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TIGHTEN": {
+   "words": [
+    "tighten"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TIPPI": {
+   "words": [
+    "tippi"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TOGETHER": {
+   "words": [
+    "together"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TOMATO": {
+   "words": [
+    "tomato"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TOOLS": {
+   "words": [
+    "tools"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TOUCH": {
+   "words": [
+    "touch"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TOWARD": {
+   "words": [
+    "toward"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TOWN": {
+   "words": [
+    "town"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TRACK": {
+   "words": [
+    "track"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TRANSPORT": {
+   "words": [
+    "transport"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TREE": {
+   "words": [
+    "tree"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TROPHY": {
+   "words": [
+    "trophy"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TRUCK": {
+   "words": [
+    "truck"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TRY": {
+   "words": [
+    "try"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TUB": {
+   "words": [
+    "tub"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TURN": {
+   "words": [
+    "turn"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TURN-LEFT": {
+   "words": [
+    "turn left"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TURNIP": {
+   "words": [
+    "turnip"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TV": {
+   "words": [
+    "tv"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TYPEWRITER": {
+   "words": [
+    "typewriter"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "TYPIST": {
+   "words": [
+    "typist"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "UGLY": {
+   "words": [
+    "ugly"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "UMBRELLA": {
+   "words": [
+    "umbrella"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "UNIFORM": {
+   "words": [
+    "uniform"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "UNIVERSITY": {
+   "words": [
+    "university"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "UP": {
+   "words": [
+    "up"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "URDU": {
+   "words": [
+    "urdu"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "VADODARA": {
+   "words": [
+    "vadodara"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "VAN": {
+   "words": [
+    "van"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "VEGETABLE": {
+   "words": [
+    "vegetable",
+    "vegetables"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "VELVET": {
+   "words": [
+    "velvet"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "VERY-VERY-DIFFICULT": {
+   "words": [
+    "very very difficult"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "VIDEO": {
+   "words": [
+    "video"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "VISIT": {
+   "words": [
+    "visit"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "VOLLEYBALL": {
+   "words": [
+    "volleyball"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "VOMIT": {
+   "words": [
+    "vomit"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "VOTE": {
+   "words": [
+    "vote"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WALES": {
+   "words": [
+    "wales"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WALK-ACROSS": {
+   "words": [
+    "walk across"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WAS": {
+   "words": [
+    "was"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WASH": {
+   "words": [
+    "wash"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WASTE": {
+   "words": [
+    "waste"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WEAPON": {
+   "words": [
+    "weapon"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WEAVER": {
+   "words": [
+    "weaver"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WEIGH": {
+   "words": [
+    "weigh"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WEIGHT": {
+   "words": [
+    "weight"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WELL": {
+   "words": [
+    "well"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WEST": {
+   "words": [
+    "west"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WHEAT": {
+   "words": [
+    "wheat"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WHISTLE": {
+   "words": [
+    "whistle"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WHITE": {
+   "words": [
+    "white"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WIDE": {
+   "words": [
+    "wide"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WILL": {
+   "words": [
+    "will"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WIN": {
+   "words": [
+    "win"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WIPE": {
+   "words": [
+    "wipe"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WIRE": {
+   "words": [
+    "wire"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WORD": {
+   "words": [
+    "word"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WORRY": {
+   "words": [
+    "worry"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WORSE": {
+   "words": [
+    "worse"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WORST": {
+   "words": [
+    "worst"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WRESTLING": {
+   "words": [
+    "wrestling"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WRITE": {
+   "words": [
+    "write"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WRITE-DOWN": {
+   "words": [
+    "write down"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WRITE-SEND": {
+   "words": [
+    "write send"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "WRONG": {
+   "words": [
+    "wrong"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "YEAH": {
+   "words": [
+    "yeah"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "YELLOW": {
+   "words": [
+    "yellow"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "YOURSELF": {
+   "words": [
+    "yourself"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "YOURSELVES": {
+   "words": [
+    "yourselves"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  },
+  "ZOO": {
+   "words": [
+    "zoo"
+   ],
+   "cat": "other",
+   "status": "unverified",
+   "source": "SilentTalk clip name (unverified)"
+  }
+ }
+}

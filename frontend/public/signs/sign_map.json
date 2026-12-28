@@ -1,0 +1,4463 @@
+{
+ "_readme": "Maps sign tokens (glosses) to animation assets in library.json. asset=null means no animation exists. verified=true only after an ISL signer/ISLRTC reference confirmed the sign. Regenerate: python signs/build_sign_map.py",
+ "tokens": {
+  "0": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "1": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "10": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "2": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "3": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "4": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "5": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "6": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "7": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "8": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "9": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ABOUT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ABOVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ABSORB": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ACCEPT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ACCESS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ACCIDENT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ACCUSE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ACHAKAN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ACROSS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ACT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ACTING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ACTIVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ACTOR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ACTRESS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ADD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ADDRESS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ADVICE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ADVISE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AEROPLANE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AFRAID": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AFRICA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AFTER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AFTERNOON": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AGAIN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AGE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AGREE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ALIVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ALL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ALL-DAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ALL-OVER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ALLAH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ALLOW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ALMIRAH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ALONE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ALSO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ALTHOUGH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ALWAYS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AMBULANCE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AMERICA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AMONG": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ANDHRA-PRADESH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ANGEL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ANGRY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ANNOUNCE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ANSWER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ANY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ANYTHING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "APPEAR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "APPLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "APPLY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "APPOINTMENT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AREA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ARGUE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AROUND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ARRANGE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ARREST": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ARRIVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ART": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ASIA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ASSAM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ATTEND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AUDIOLOGIST": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AUDITORIUM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AUSTRALIA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AUSTRIA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AUTORICKSHAW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AVAILABLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AVOID": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "AXE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BAD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BADMINTON": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BAG": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BAKE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BANDAGE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BANK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BASKETBALL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BAT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BATH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BEAK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BEAR-WITH-IT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BEAT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BEAUTIFUL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BECAUSE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BECOME": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BEFORE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BEHIND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BELGIUM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BELL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BELOW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BENCH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BEND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BENEFIT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BERTH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BEST": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BETTER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BETWEEN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BHAGAT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BHANGRA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BIBLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BIG": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BILL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BIRD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BLACK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BLACK-BOARD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BLOW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BLUE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BOAT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BODY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BOGIES": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BOIL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BOOK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BORROW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BOTH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BOWL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BOXING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BOY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BREAK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BRIDGE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BRIGHTON": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BRING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BRITAIN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BROOM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BROWN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BRUSH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BUDH-POORNIMA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BUILDING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BULB": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BULLOCK-CART": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BUS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BUS-STOP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BUSY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BUT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BUY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "BYE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CABBAGE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CALCULATOR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CALL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CAN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CANCEL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CANNOT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CAR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CARD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CARPENTER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CARROM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CARROT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CARRY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CATCH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CAULIFLOWER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CEMENT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CENTER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CERTIFICATE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHAIR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHALK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHANGE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHANGE-MIND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHASE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHECK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHEMISTRY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHEQUE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHESS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHILD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHILLY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHRISTIAN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHRISTMAS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CHURCH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CINEMA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CIRCLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CIRCUS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CLAP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CLASS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CLASSROOM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CLERK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CLICK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CLIMB": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CLINIC": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CLOSE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CLOUD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CLOWN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COBBLER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COLLECT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COLLEGE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COLOUR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COME": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COME-OVER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COME-TO-YOU": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COMMUNICATE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COMMUNICATION": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COMPARE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COMPASS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COMPLAIN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COMPLAINT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COMPUTER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CONCENTRATE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CONFUSE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CONGRATULATIONS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CONTINUE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CONTROL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COOK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COOLIE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COPY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CORRECT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COUNT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COUNTER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "COVER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CRASH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CREAM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CRICKET": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CRITICIZE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CROW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CRY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CUCUMBER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CUP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CUT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "CYCLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DATE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DEAF": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DECREASE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DELETE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DEPT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DESK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DEVELOP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DIFFERENCES": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DIFFERENT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DIFFICULT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DISCUSS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DIVIDE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DO-NOT-LIKE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DOCTOR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DOCUMENT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DOWN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DRAW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DREAM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DRINK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DRINKING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "DRIVING-LICENSE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EARLY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EASY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EAT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EDUCATION": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EID": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ELECTRICIAN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ELECTRICITY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EMAIL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EMPTY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ENCOURAGE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ENGINE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ENGLAND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ENGLISH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ENJOY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ENTER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EQUAL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ERASER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ESCAPE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ESSAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EVENING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EVERY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EVERY-YEAR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EVERYONE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EXAM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EXAMINATION": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EXAMINE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EXAMPLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EXCUSE-ME": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EXPENSIVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EXPERIENCE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "EYELASH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FACTORY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FALL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FAMILY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FAR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FARMER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FAST": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FAT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FATHER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FEAR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FEE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FEED": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FEEL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FEW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FIGHT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FILL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FIND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FINISH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FLOOD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FLOOR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FLY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FOOD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FOR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FOREVER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FORGIVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FORM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FRANCE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FREE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FRIDAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FRIEND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "FROM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GERMANY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GET": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GIRL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GIVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GOLD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GOOD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GOOD-AFTERNOON": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GOOD-EVENING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GOOD-MORNING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GOOD-NIGHT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GREECE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GREEN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "GREY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HANG": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HARD-OF-HEARING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HAVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HAVE-A-LOOK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HEARING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HELLO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HELP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HERE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HILL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HIMSELF": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HINDI": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HINDU": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HIRE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HIS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HOCKEY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HOLD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HOLLAND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HOME": {
+   "asset": {
+    "type": "word",
+    "key": "HOME"
+   },
+   "verified": false,
+   "source": "Sign-Kit pose data (igennova/Avatar-based-ISL-Toolkit)",
+   "note": ""
+  },
+  "HOSPITAL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HOUR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HOW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HOW-ARE-YOU": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HOW-MANY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HOW-MUCH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "HUNGRY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ID-CARD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "IDEA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "IF": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "IGNORE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "IMPOSSIBLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "IMPROVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "IN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "IN-FRONT-OF": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "INCREASE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "INFORM-US": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "INFORMATION": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "INJECTION": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "INSIDE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "INTERNET": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "INTERPRETER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ISSUES": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "JAIN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "JANUARY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "JEALOUS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "JEEP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "JOIN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "JUG": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "JUMP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "JUNE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "JUST-A-MOMENT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KANNADA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KANPUR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KARATE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KEEP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KERALA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KEY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KEYBOARD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KITE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KNOW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KNOW-WELL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KNOWLEDGE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "KOLI": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LABORATORY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LADDER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LANGUAGES": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LAST": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LATE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LATER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LAUGH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LEAD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LEAK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LEARN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LEAVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LECTURER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LEFT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LEND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LESS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LET-ME-KNOW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LETTER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LEVEL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LIBRARY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LICENSE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LIKE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LIST": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LITTER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LIVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LOCK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LONG": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LORRY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LOSE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LOSS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LOTUS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LOUD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "LOVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MAN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MANGO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MANNER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MANY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MARCH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MARRIAGE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MAYBE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ME": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MEDICINE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MEET": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MIND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MINUTE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MISTAKE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MONDAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MONEY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MONTH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MORE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MORNING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MOTHER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MUST": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "MY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NAGPUR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NAILS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NAME": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NATIONAL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NEAR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NEAREST": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NEED": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NEEDLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NEW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NEWS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NEXT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NEXT-YEAR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NICE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NIGHT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NOBODY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NONE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NOT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NOTHING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NOW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NUMBER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "NURSE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OFFER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OFFICE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OFFICER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OFTEN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OLD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ON": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ONION": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ONLY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OOTY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OPEN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OPEN-DOORS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OPERATION": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ORANGE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ORDER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ORGANISE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OUR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OURSELF": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OUT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OUTSIDE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OVER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "OWN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PARANOID": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PARTS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PASSPORT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PEN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PERSON": {
+   "asset": {
+    "type": "word",
+    "key": "PERSON"
+   },
+   "verified": false,
+   "source": "Sign-Kit pose data (igennova/Avatar-based-ISL-Toolkit)",
+   "note": ""
+  },
+  "PHONE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PHONE-ME": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PHONE-YOU": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PHOTO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PICK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PINK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PLAN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PLEASE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "POLICE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "POOR-YOU": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "POSSIBLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "POT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "POUND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "POWER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PRACTICE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PRAYER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PRETEND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PRICE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PRINT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PROBLEM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PROFIT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PROVIDE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "PURPLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "QUESTION": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "QUEUE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "QUIET": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "QUOTE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "QURAN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "RAIN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "RATION-CARD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "READ": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "READY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "RECEPTION": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "RECTANGLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "RED": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "REGIONS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "REGULAR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "REMIND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "REMOVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "REPEAT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "RESEARCH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "RESPONSIBILITY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "RESPONSIBLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "RESULT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "RIGHT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ROOF": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ROOM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "RUN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SAD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SAME": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SATURDAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SAVE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SCHOOL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SCIENCE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SCOTLAND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SCREEN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SEARCH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SEE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SEND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SERVICE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SEWING-MACHINE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SHAKE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SHE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SHORT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SHOULD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SHOW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SIGN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SILVER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SINCE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SIT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SIT-AND-MEET": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SLOW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SMALL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SOFT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SOME": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SOMEONE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SOMETHING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SORRY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SPEAK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SPELLING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "START": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "STATION": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "STAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "STOP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "STRAIGHT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "STUBBORN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SUBMIT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SUNDAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "SWITZERLAND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TABLA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TABLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TABLET": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TAILOR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TAKE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TALL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TAMIL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TAP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TASTE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TAXI": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TEACH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TEACH-ME": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TEACH-YOU": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TEACHER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TEAR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TEASE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TEAT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TECHNICAL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TEETH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TEMPERATURE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TEMPLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TENNIS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THANK-YOU": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THAT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THEIF": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THEIR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THEMSELVES": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THEN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THERE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THERMOMETER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THERMUS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THESE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THEY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THINK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THIRSTY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THIS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THORN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THOSE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THREAD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THROW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THUMB": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THUMB-UP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "THURSDAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TICKET": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TICKET-CHECKER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TIE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TIFFIN-BOX": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TIGHT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TIGHTEN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TIME": {
+   "asset": {
+    "type": "word",
+    "key": "TIME"
+   },
+   "verified": false,
+   "source": "Sign-Kit pose data (igennova/Avatar-based-ISL-Toolkit)",
+   "note": ""
+  },
+  "TIPPI": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TODAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TOGETHER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TOILET": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TOMATO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TOMORROW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TONIGHT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TOO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TOOLS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TOUCH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TOWARD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TOWN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TRACK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TRAIN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TRANSPORT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TRAVEL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TREE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TROPHY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TRUCK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TRY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TUB": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TUESDAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TURN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TURN-LEFT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TURNIP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TV": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TYPEWRITER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "TYPIST": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "UGLY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "UMBRELLA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "UNDER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "UNDERSTAND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "UNIFORM": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "UNIVERSITY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "UNLESS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "UNTIL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "UP": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "URDU": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "USE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "VADODARA": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "VAN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "VEGETABLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "VELVET": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "VERY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "VERY-VERY-DIFFICULT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "VIDEO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "VISIT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "VOLLEYBALL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "VOMIT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "VOTE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WAIT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WALES": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WALK-ACROSS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WANT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WAS": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WASH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WASTE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WATER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WEAPON": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WEAVER": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WEDNESDAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WEEK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WEIGH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WEIGHT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WELCOME": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WELL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WEST": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WHAT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WHEAT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WHEN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WHERE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WHICH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WHILE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WHISTLE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WHITE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WHO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WHOSE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WHY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WIDE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WILL": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WIN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WIPE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WIRE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WITH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WITHOUT": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WOMAN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WORD": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WORK": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WORRY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WORSE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WORST": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WRESTLING": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WRITE": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WRITE-DOWN": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WRITE-SEND": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "WRONG": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "YEAH": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "YEAR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "YELLOW": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "YES": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "YESTERDAY": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "YOU": {
+   "asset": {
+    "type": "word",
+    "key": "YOU"
+   },
+   "verified": false,
+   "source": "Sign-Kit pose data (igennova/Avatar-based-ISL-Toolkit)",
+   "note": ""
+  },
+  "YOUR": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "YOURSELF": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "YOURSELVES": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  },
+  "ZOO": {
+   "asset": null,
+   "verified": false,
+   "source": null,
+   "note": "no animation asset yet: fingerspelled as a fallback"
+  }
+ }
+}

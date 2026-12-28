@@ -1,0 +1,7906 @@
+{
+"A": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -0.6333
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -1.1361
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": 1.1222
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -0.2503
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.672
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.9106
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 0.2123
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.5346
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 0.8063
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -1.26
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -1.26
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": -0.6333
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 1.1361
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -1.1222
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -0.2503
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.672
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.9106
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 0.2123
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.5346
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -0.8063
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 1.26
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 1.26
+}
+]
+},
+"B": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 2.0746
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": 1.2279
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -0.5827
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -2.9878
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": -0.5699
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.8766
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 1.4795
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.3898
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 0.9825
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0.6975
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0.6525
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0.45
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0.775
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0.725
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0.5
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0.775
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0.725
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0.5
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0.8525
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0.7975
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0.55
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.252
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.252
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": -1.0669
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 1.2279
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -0.5827
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -0.2111
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.6396
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.8922
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 0.2229
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.3898
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -0.9825
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -0.6975
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -0.6525
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -0.45
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -0.775
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -0.725
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -0.5
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -0.775
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -0.725
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -0.5
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -0.8525
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -0.7975
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -0.55
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.252
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.252
+}
+]
+},
+"C": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -2.2003
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -1.0545
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -0.3298
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -2.5516
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 1.023
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": -2.2812
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 1.8114
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.7955
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": -1.1001
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 1.395
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 1.305
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0.9
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 1.4725
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 1.3775
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0.95
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 0.1825
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -0.4433
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -1.3053
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -0.3511
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.544
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -0.2106
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": -0.2053
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": 0.4016
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": 0.0517
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -0.31
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -0.29
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -0.2
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -0.3875
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -0.3625
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -0.25
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -0.5425
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -0.5075
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -0.35
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.252
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.252
+}
+]
+},
+"D": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 1.7346
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": 1.2497
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -0.3464
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -2.9091
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": -0.5674
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.9568
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 1.7819
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": -0.1122
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 1.2087
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.63
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.63
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 3.0366
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 0.4374
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 1.391
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 1.4513
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 0.4143
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.3236
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 0.7302
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.0232
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -1.4684
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 1.26
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 1.26
+}
+]
+},
+"E": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -1.1432
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -1.2451
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": 0.47
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -0.0845
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.7477
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.7281
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 0.1731
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.5568
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 1.0944
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0.8525
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0.7975
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0.55
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0.8525
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0.7975
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0.55
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0.93
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0.87
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0.6
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.0075
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0.9425
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0.65
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 1.9984
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -1.2451
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 0.47
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -3.0556
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 0.4991
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.702
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.4297
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.5568
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -1.0944
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -0.8525
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -0.7975
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -0.55
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -0.8525
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -0.7975
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -0.55
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -0.93
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -0.87
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -0.6
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -1.0075
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -0.9425
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -0.65
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0
+}
+]
+},
+"F": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -0.0587
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": 0.0801
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": 1.2653
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": 1.496
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.8097
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": -1.4131
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 0.7603
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 1.2615
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": -0.3145
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 2.9428
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 0.1496
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 1.2804
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 2.0771
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -1.0169
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -0.9971
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 2.0799
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -1.273
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": 0.4066
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.378
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.378
+}
+]
+},
+"G": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -0.0736
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": 0.4906
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": 1.4172
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": 2.0442
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": -0.9464
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": -1.0199
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": -2.7913
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.9002
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 0.6775
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.756
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.756
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 2.7634
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 0.6088
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 1.6241
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 1.5647
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.3753
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.539
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.5018
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.6675
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": 0.6063
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": -0.8
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0
+}
+]
+},
+"H": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -3.0936
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -0.0546
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -1.2471
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": 1.4663
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": -0.7623
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.424
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 1.7154
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": -1.375
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 1.37
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.252
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.252
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": -0.1872
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -0.1354
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -1.2714
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -1.3487
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.4147
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.0584
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 0.8794
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": 1.313
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -1.8714
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.252
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.252
+}
+]
+},
+"I": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -1.464
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -1.2255
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": 0.2751
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -0.5502
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.5609
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 2.3842
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 0.4344
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.3205
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 0.2114
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -1.26
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -1.26
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 2.8622
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 0.4872
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 1.4975
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 2.1042
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.3926
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -0.5785
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.0532
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.8641
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -0.8815
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.378
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.378
+}
+]
+},
+"J": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -1.7468
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -1.2011
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -0.0022
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -1.2671
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 1.2795
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 2.8187
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 0.3352
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 1.0725
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 0.9989
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0.155
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0.145
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0.1
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0.155
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0.145
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0.1
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0.2325
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0.2175
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0.15
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0.31
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0.29
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0.2
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": -0.7243
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 1.1777
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -0.9635
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -0.1133
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.6199
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.7553
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 0.1024
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -1.0777
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -0.5156
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": -0.8
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0
+}
+]
+},
+"K": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -2.2134
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -1.0754
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -0.3437
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -0.5939
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.7726
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 2.3365
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 0.8931
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": -0.2428
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 1.6868
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0.465
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0.435
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0.3
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0.465
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0.435
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0.3
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0.62
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0.58
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0.4
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0.62
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0.58
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0.4
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": -0.0417
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -0.3798
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -1.3439
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 1.7771
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 1.2291
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": 1.3234
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 2.0059
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": 0.1743
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -1.4271
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 1.008
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 1.008
+}
+]
+},
+"L": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -1.6555
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -1.2149
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": 0.1292
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -2.1216
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 1.1754
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": -2.6502
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 1.0629
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": -0.1814
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": -0.9812
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0.8
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 2.8622
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 0.4872
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 1.4975
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 2.1042
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.3926
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -0.5785
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.0532
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.8641
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -0.8815
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.378
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.378
+}
+]
+},
+"M": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 0.0335
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": 0.2957
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": 1.3119
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -1.7099
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": -1.0384
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.3921
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 2.1176
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.5064
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 1.1639
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -1.008
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -1.008
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": -0.4023
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -0.5621
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -1.5981
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 1.7344
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 0.4643
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": 1.1822
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.6896
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": 0.2226
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -1.9406
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 1.008
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 1.008
+}
+]
+},
+"N": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 0.0335
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": 0.2957
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": 1.3119
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -1.7099
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": -1.0384
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.3921
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 2.1176
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.5064
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 1.1639
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -1.008
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -1.008
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": -0.4023
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -0.5621
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -1.5981
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 1.7344
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 0.4643
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": 1.1822
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.6896
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": 0.2226
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -1.9406
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 1.008
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 1.008
+}
+]
+},
+"O": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 1.428
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": 1.2299
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -0.1683
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -2.6819
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": -0.5496
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 2.3044
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 1.6139
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.2617
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 0.2553
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0.8525
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0.7975
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0.55
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0.93
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0.87
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0.6
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 1.0075
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0.9425
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0.65
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.085
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.015
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0.7
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.63
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.63
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 2.8622
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 0.4872
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 1.4975
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 2.1042
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.3926
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -0.5785
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.0532
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.8641
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -0.8815
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.378
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.378
+}
+]
+},
+"P": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -1.1495
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -1.2282
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": 0.4694
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -0.2515
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.8672
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.8522
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 0.345
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.3346
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 1.1724
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0.155
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0.145
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0.1
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": -0.0989
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -0.4336
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -1.3829
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 2.2039
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 1.3544
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": 0.8987
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 2.0785
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": 0.1498
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -1.3173
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 1.26
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 1.26
+}
+]
+},
+"Q": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 3.0065
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -0.4565
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -1.4271
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": 1.6895
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.3994
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.3068
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 1.6162
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 1.3095
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": -0.3694
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 0.8197
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -1.0039
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -0.5629
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -0.0789
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 0.1151
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": 2.0797
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 0.1215
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.1036
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": 0.7977
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -0.93
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -0.87
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -0.6
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.63
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.63
+}
+]
+},
+"R": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 3.1016
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -0.2762
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -1.3182
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": 1.7698
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.8383
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.3141
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 1.4966
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 1.1532
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 0.1912
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0.31
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0.29
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0.2
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0.31
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0.29
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0.2
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0.31
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0.29
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0.2
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0.31
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0.29
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0.2
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 2.9317
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 0.4381
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 1.4368
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 1.068
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 1.2559
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.0465
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 0.3428
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": 0.1291
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -1.7825
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0.15
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": -0.15
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 1.26
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 1.26
+}
+]
+},
+"S": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 3.0721
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -0.3998
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -1.3799
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": 2.148
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.8201
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 0.8656
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 1.5215
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.3864
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 0.8419
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0.31
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0.29
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0.2
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0.31
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0.29
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0.2
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0.465
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0.435
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0.3
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0.465
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0.435
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0.3
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 2.5911
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -1.1299
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 1.2348
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -3.0848
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 0.343
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.7256
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.9957
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.9938
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": 0.2382
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -1.55
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -1.45
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -1
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.252
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.252
+}
+]
+},
+"T": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 2.9617
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -0.5742
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -1.4844
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": 1.6911
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.4873
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.2516
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 2.2974
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 1.1391
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": -1.3328
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 0.6875
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -0.9121
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -0.545
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -3.0889
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 0.0996
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.95
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.2498
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.8563
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -1.469
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.378
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.378
+}
+]
+},
+"U": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 2.1077
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": 1.2154
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -0.6353
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": 2.9053
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.3576
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 2.0874
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 2.3529
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.0307
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": -0.8882
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -1.26
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -1.26
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 2.8622
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 0.4872
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 1.4975
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 2.1042
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.3926
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -0.5785
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.0532
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.8641
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -0.8815
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.378
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.378
+}
+]
+},
+"V": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 1.6416
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": 1.2451
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -0.2197
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": 2.9643
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.3244
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 2.1229
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 2.3371
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": -0.0433
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": -0.83
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": -0.3
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0.3
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 1.55
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 1.45
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -1.26
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -1.26
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 2.8622
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 0.4872
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 1.4975
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 2.1042
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.3926
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -0.5785
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.0532
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.8641
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -0.8815
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.378
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.378
+}
+]
+},
+"W": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -0.0428
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": 0.2783
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": 1.3235
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -1.6888
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": -1.0403
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.4145
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 1.9334
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 1.1984
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 0.7462
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0.155
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0.145
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0.1
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": -0.2
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0.155
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0.145
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0.1
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0.155
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0.145
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0.1
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0.2
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0.155
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0.145
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0.1
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0.35
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": -0.0428
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -0.2783
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -1.3235
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -1.6888
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 1.0403
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.4145
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.9334
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -1.1984
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -0.7462
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -0.155
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -0.145
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -0.1
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0.2
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -0.155
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -0.145
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -0.1
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -0.155
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -0.145
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -0.1
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": -0.2
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -0.155
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -0.145
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -0.1
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": -0.35
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.378
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.378
+}
+]
+},
+"X": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -0.7274
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -1.1849
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": 0.9531
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -0.0706
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.6025
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.7106
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 0.1548
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.4678
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 0.9904
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0.465
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0.435
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0.3
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0.465
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0.435
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0.3
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0.465
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0.435
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0.3
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0.465
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0.435
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0.3
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": -0.2314
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -0.2813
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": -1.3743
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -1.7545
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 1.2967
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.3384
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 2.0256
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.4702
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -1.0435
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": -0.465
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": -0.435
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": -0.3
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.378
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.378
+}
+]
+},
+"Y": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": 3.1269
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -0.3507
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -1.3315
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": 1.6075
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 0.1738
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 1.2863
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 0.5405
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.7825
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 1.3173
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 2.9591
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": 0.3316
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 1.3629
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": 1.5624
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": -0.1942
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.5549
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 0.938
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.4196
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": -0.9979
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.378
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.378
+}
+]
+},
+"Z": {
+"targets": [
+{
+"bone": "mixamorigRightArm",
+"axis": "x",
+"to": -2.0267
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "y",
+"to": -1.1541
+},
+{
+"bone": "mixamorigRightArm",
+"axis": "z",
+"to": -0.1639
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "x",
+"to": -0.9967
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "y",
+"to": 1.0607
+},
+{
+"bone": "mixamorigRightForeArm",
+"axis": "z",
+"to": 2.63
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "x",
+"to": 0.3139
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "y",
+"to": 0.8214
+},
+{
+"bone": "mixamorigRightHand",
+"axis": "z",
+"to": 1.1614
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigRightHandThumb2",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigRightHandThumb3",
+"axis": "y",
+"to": -0.378
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "x",
+"to": 1.5939
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "y",
+"to": -1.2212
+},
+{
+"bone": "mixamorigLeftArm",
+"axis": "z",
+"to": 0.1576
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "x",
+"to": -3.0697
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "y",
+"to": 0.3033
+},
+{
+"bone": "mixamorigLeftForeArm",
+"axis": "z",
+"to": -1.93
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "x",
+"to": 1.9713
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "y",
+"to": -0.8593
+},
+{
+"bone": "mixamorigLeftHand",
+"axis": "z",
+"to": 0.2575
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandIndex1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandMiddle1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandRing1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky2",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky3",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandPinky1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "x",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "y",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb1",
+"axis": "z",
+"to": 0
+},
+{
+"bone": "mixamorigLeftHandThumb2",
+"axis": "y",
+"to": 0.378
+},
+{
+"bone": "mixamorigLeftHandThumb3",
+"axis": "y",
+"to": 0.378
+}
+]
+}
+}

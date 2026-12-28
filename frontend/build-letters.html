@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Build letters from images</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; max-width: 820px; margin: 24px auto; padding: 0 16px; color: #1a1a1d; }
+  fieldset { border: 1px solid #ccc; border-radius: 10px; margin: 14px 0; padding: 12px 16px; }
+  label { display: block; margin: 6px 0; } button { padding: 8px 14px; border-radius: 8px; border: 1px solid #888; background: #fff; cursor: pointer; }
+  button:disabled { opacity: .5; } #log { white-space: pre-wrap; font: 13px/1.4 ui-monospace, monospace; background: #f4f6fb; padding: 10px; border-radius: 8px; max-height: 240px; overflow: auto; }
+  table { border-collapse: collapse; } td, th { border: 1px solid #ddd; padding: 3px 8px; font-size: 13px; } .muted { color: #666; font-size: 13px; }
+</style></head><body>
+<h1>Build letters &amp; digits from images</h1>
+<p class="muted">Turns a folder of hand-sign photos (for example the Kaggle dataset <code>rushilverma07/indian-sign-language-alphabet-dataset</code> or <code>ananyaarya22/isl-data</code>: classes 0–9 and A–Z) into a file for
+<b>Import letters/digits file</b> in the app's Letters mode. Runs in this tab with the same hand tracker as the app; nothing is uploaded. Check the dataset's licence first.</p>
+<fieldset><legend>1. Images</legend>
+  <label>A folder with one sub-folder per class (<code>A/…jpg</code>, <code>7/…jpg</code>): <input id="folder" type="file" webkitdirectory /></label>
+  <label>…or several image files whose names start with the class (<code>A_1.jpg</code>, <code>7-3.png</code>): <input id="files" type="file" accept="image/*" multiple /></label>
+  <label>Max images per class: <input id="maxPer" type="number" value="80" min="1" max="1000" /></label>
+  <label>Keep per class in the file: <input id="keep" type="number" value="40" min="1" max="200" /></label>
+</fieldset>
+<fieldset><legend>1b. Add to an existing file (optional)</legend>
+  <label>Existing letters file: <input id="existing" type="file" accept="application/json" /></label></fieldset>
+<p><button id="go" disabled>Build</button> <button id="dl" disabled>Download my-letters.json</button> <button id="stop" disabled>Stop</button></p>
+<progress id="prog" value="0" max="1" style="width:100%"></progress><div id="log"></div>
+<h3>Check on held-out images</h3>
+<p class="muted">Every 5th image of each class is kept aside and matched against the rest. Photos from one dataset are often similar to each other (same person and background), so this can be optimistic; it does not predict accuracy on your own webcam, so also try the letters live.</p>
+<div id="result"></div>
+<script type="module" src="/src/tools/buildLetters.js"></script>
+</body></html>

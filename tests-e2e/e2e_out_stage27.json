@@ -1,0 +1,16 @@
+{
+ "checks": {
+  "live status line is shown with state text": "PASS",
+  "fps and ms per frame are shown": "PASS",
+  "an ended camera shows a clear message": "PASS",
+  "no page errors (full model)": "PASS",
+  "fast (lite) hand model runs and reports speed": "PASS",
+  "no page errors (fast model)": "PASS",
+  "with no hand in view the tracker goes idle (throttled)": "PASS"
+ },
+ "measured": {
+  "full_model_hand_in_view": "2 fps \u00b7 469 ms",
+  "fast_model_hand_in_view": "4 fps \u00b7 248 ms",
+  "no_hand_in_view": "4 fps \u00b7 246 ms \u00b7 idle (no hand)"
+ }
+}

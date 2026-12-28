@@ -1,0 +1,99 @@
+{
+ "_readme": [
+  "ISL grammar settings. These are ASSUMPTIONS to be confirmed with ISLRTC material or a fluent ISL signer.",
+  "wh_position: where WHAT/WHERE/WHO... go in the sentence: 'start' (matches the project diagram: WHAT YOUR NAME) or 'end'.",
+  "  As far as I know many ISL descriptions put question words at the END, so test both with a signer.",
+  "time_first: move time expressions (TOMORROW, 5 PM) to the front of the clause.",
+  "word order inside a clause: [time] [subject] [objects/complements] [adverbs] [verb] [modal] [NOT]  (subject-object-verb).",
+  "unknown_other: same for unknown verbs/adjectives/adverbs. Now .fingerspell. so no content word is ever silently lost; use .flag. to mark it missing instead.",
+  "past_marker / future_marker: gloss to add after the verb for past / future tense, or null for none (time words carry tense).",
+  "unknown_word: what to do with a word that has no entry in lexicon.json: 'fingerspell', 'flag' (marked missing) or 'skip'.",
+  "drop_lemmas: extra words removed entirely (no sign).",
+  "keep_prepositions: prepositions to keep as glosses (all other prepositions are removed).",
+  "drop_lemmas now holds only filler words. Words that change the meaning (without, but, or, only, very, also, too, unless, every...) are signs in lexicon.json and are KEPT.",
+  "existential_gloss: sign used for 'there is/are' (Is there a bus? -> BUS ... HAVE). null = drop it. Assumption, to be confirmed with a signer.",
+  "motion_verbs: 'to' right after these verbs (go to the bank) is not signed again - the verb already shows direction. Elsewhere 'to' is kept (give it TO him).",
+  "keep_time_prepositions: time prepositions that are kept as signs (after five days -> AFTER 5 DAY). Others (at 5 pm, in the morning) are dropped.",
+  "verb_bound_prepositions: preposition that is part of the verb and adds no meaning (apply FOR, wait FOR). Everything else is kept.",
+  "light_verb_have: 'have' + this object does not mean 'possess' (have breakfast = EAT, have tea = DRINK, have medicine = TAKE). Add words as needed."
+ ],
+ "wh_position": "start",
+ "time_first": true,
+ "past_marker": null,
+ "future_marker": null,
+ "unknown_word": "fingerspell",
+ "keep_prepositions": [],
+ "drop_lemmas": [
+  "just",
+  "quite",
+  "actually",
+  "well",
+  "okay",
+  "ok",
+  "so"
+ ],
+ "max_chars": 1000,
+ "unknown_other": "fingerspell",
+ "existential_gloss": "HAVE",
+ "motion_verbs": [
+  "go",
+  "come",
+  "travel",
+  "walk",
+  "run",
+  "drive",
+  "reach",
+  "arrive",
+  "return",
+  "move",
+  "head",
+  "ride",
+  "fly"
+ ],
+ "keep_time_prepositions": [
+  "after",
+  "before",
+  "until",
+  "till",
+  "since"
+ ],
+ "verb_bound_prepositions": {
+  "apply": [
+   "for"
+  ],
+  "wait": [
+   "for"
+  ],
+  "ask": [
+   "for"
+  ],
+  "search": [
+   "for"
+  ],
+  "look": [
+   "for"
+  ],
+  "pay": [
+   "for"
+  ]
+ },
+ "light_verb_have": {
+  "breakfast": "EAT",
+  "lunch": "EAT",
+  "dinner": "EAT",
+  "meal": "EAT",
+  "food": "EAT",
+  "snack": "EAT",
+  "supper": "EAT",
+  "tea": "DRINK",
+  "coffee": "DRINK",
+  "water": "DRINK",
+  "milk": "DRINK",
+  "juice": "DRINK",
+  "bath": "BATH",
+  "shower": "BATH",
+  "medicine": "TAKE",
+  "tablet": "TAKE",
+  "pill": "TAKE"
+ }
+}
